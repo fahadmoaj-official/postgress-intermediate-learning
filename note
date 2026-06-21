@@ -1,0 +1,4 @@
+-- select current_user;
+
+-- select current_database();
+
