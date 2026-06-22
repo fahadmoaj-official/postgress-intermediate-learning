@@ -1,11 +1,14 @@
+-- db -> schema -> table -> rows
 
--- create a schmmea;
-CREATE SCHEMA if NOT EXISTS southeast_schema;
+-- if not exists is going to prevent an error if the schema is already created
+CREATE SCHEMA IF NOT EXISTS basics;
 
-CREATE extension if not exists pgcrypto;
 
+CREATE EXTENSION IF NOT EXISTS pgcrypto;
+
+
+-- query
 
 SELECT schema_name
 FROM information_schema.schemata
 ORDER BY schema_name;
-
